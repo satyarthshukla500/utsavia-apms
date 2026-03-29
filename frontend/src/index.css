@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+h1, h2, h3 {
+  font-family: 'Cinzel', serif;
+}
